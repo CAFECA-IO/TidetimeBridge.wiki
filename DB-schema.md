@@ -1,5 +1,12 @@
 # DB schema
 
+## level DB
+
+tableName.key = JsonObject
+
+- key: table.pk
+- JsonObject: data contain each the table column
+
 ## bridgeDetail
 
 | name | type | description |
