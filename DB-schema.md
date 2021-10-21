@@ -12,9 +12,10 @@ tableName.key = JsonObject
 | name | type | description |
 | ---- | ---- | ---- |
 | pk | string | srcChainID-srcTxHash |
-| srcChainID | string | blockchainID like 8000003C |
+| accountId  | string | account uuid from TideWalletJs |
+| srcChainId | string | blockchainId like 8000003C |
 | srcTokenAddress | string | token contract address, if not token, set it address(0) |
-| destChainID | string | blockchainID like 8000003C |
+| destChainId | string | blockchainId like 8000003C |
 | destTokenAddress | string | token contract address, if not token, set it address(0) |
 | amount | string | amount in smallest unit |
 | srcAddress | string | srcChain tx sent from |
@@ -32,7 +33,7 @@ tableName.key = JsonObject
 | name | type | description |
 | ---- | ---- | ---- |
 | pk | string | state.srcChainID-srcTxHash |
-| srcChainID | string | blockchainID like 8000003C |
+| srcChainId | string | blockchainId like 8000003C |
 | srcTxHash | string | srcChain tx hash |
 | destTxHash | string | destChain tx hash |
 | mintOrBurnTxHash | string | record mint or burn |
